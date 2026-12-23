@@ -1,0 +1,9 @@
+{
+  "name": "solana-bryan-20261224",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": { "start": "node main.ts", "backtest": "node tools/backtest.ts" }
+}
